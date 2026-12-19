@@ -270,6 +270,20 @@ The dashboards provide several potential benefits:
 
 The project demonstrates the potential of business intelligence tools to improve access to healthcare information and support more informed patient safety decisions.
 
+Repository Structure
+
+SafetyIQ-Patient-Safety-and-Clinical-Risk-Intelligence/
+│
+├── images/
+│   ├── patient-safety-harm-intelligence.png
+│   └── never-events-intelligence.png
+│
+├── SafetyIQ.pbix
+│
+└── README.md
+
+The repository contains the Power BI report, dashboard preview images and project documentation.
+
 Conclusion
 
 SafetyIQ demonstrates the application of Microsoft Power BI to healthcare data analytics, focusing on NHS patient safety incident reporting, degrees of harm, monthly trends, organisational variation and Never Events.
