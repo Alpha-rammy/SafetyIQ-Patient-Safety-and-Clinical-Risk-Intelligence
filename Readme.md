@@ -215,3 +215,59 @@ Together, these two categories accounted for most of the reported Never Events, 
 These findings describe reported events and should not be interpreted as risk-adjusted comparisons of provider safety performance.
 
 
+Limitations
+
+The findings from SafetyIQ should be interpreted in the context of the following limitations:
+
+1. Incident reporting does not represent all patient harm: The datasets contain reported incidents. Not every incident may be reported, so recorded volumes may differ from the true occurrence of patient harm.
+
+2. Reporting culture and activity: Differences in reporting volumes across NHS organisations may reflect organisation size, patient activity and reporting practices. Higher counts do not necessarily indicate poorer patient safety performance.
+
+3. No risk-adjusted organisational comparisons: The analysis uses reported counts rather than rates based on patient activity or other appropriate denominators. It therefore cannot establish which organisations have higher underlying safety risks.
+
+4. Provisional Never Events data: The Never Events dataset covers April to October 2024 and is provisional. The figures may be subject to review and should not be treated as final annual totals.
+
+5. Different reporting datasets: The main incident dataset, NRLS monthly report and Never Events data have different structures and reporting purposes. Their figures should not be combined as though they represent separate, non-overlapping events.
+
+6. Limited causal interpretation: The dashboards identify patterns and variation in reported incidents but do not establish the causes of incidents or determine whether harm was avoidable.
+
+7. Governance & Ethical Considerations
+
+SafetyIQ uses publicly available, aggregated NHS England data for analytical and educational purposes.
+
+The project follows these principles:
+
+- Data privacy: No patient-identifiable information is used in the analysis.
+- Confidentiality: The project does not attempt to identify individual patients or disclose confidential clinical information.
+- Responsible interpretation: Reported incident counts are presented with appropriate context and are not treated as definitive measures of patient safety performance.
+- Data integrity: Data preparation and validation checks were carried out to support the accuracy and consistency of the analysis.
+- Ethical reporting: Findings are presented objectively, avoiding unsupported conclusions about individual NHS organisations or healthcare professionals.
+- Transparency: Data sources, reporting periods and analytical limitations are documented to help users understand the scope of the project.
+
+The project is intended to demonstrate responsible healthcare data analysis and support evidence-informed patient safety discussions. 
+
+Business Value
+
+SafetyIQ demonstrates how publicly available healthcare data can be transformed into structured patient safety intelligence through Power BI.
+
+The dashboards provide several potential benefits:
+
+- Improved visibility: Brings incident volumes, harm categories and Never Event patterns into an accessible reporting environment.
+- More efficient monitoring: Interactive dashboards allow users to explore reporting trends without manually reviewing multiple datasets.
+- Evidence-informed prioritisation: Highlights incident categories and reporting patterns that may warrant further clinical investigation.
+- Support for clinical governance: Provides an analytical resource for patient safety discussions, incident reviews and quality improvement planning.
+- Organisational insight: Makes variations in reported incident volumes visible while encouraging appropriate interpretation of the figures.
+
+The project demonstrates the potential of business intelligence tools to improve access to healthcare information and support more informed patient safety decisions.
+
+Conclusion
+
+SafetyIQ demonstrates the application of Microsoft Power BI to healthcare data analytics, focusing on NHS patient safety incident reporting, degrees of harm, monthly trends, organisational variation and Never Events.
+
+Through data preparation, validation, data modelling, DAX calculations and interactive dashboard development, the project transforms multiple NHS England datasets into an accessible analytical resource.
+
+The project has strengthened my practical understanding of healthcare data analysis and demonstrated how business intelligence can support patient safety monitoring, clinical governance and quality improvement.
+
+SafetyIQ also reinforces the importance of responsible data interpretation, particularly when analysing reported incidents and comparing healthcare organisations.
+
+
