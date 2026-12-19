@@ -110,3 +110,108 @@ The model includes:
 The date table is connected to the main incident, NRLS and monthly Never Events tables through their respective date fields. The Never Events category and provider tables are analysed separately because they do not share the same monthly date structure.
 
 This structure supports the dashboard calculations while keeping datasets with different reporting structures distinct.
+
+
+Dashboard Features
+
+SafetyIQ contains two interactive Power BI dashboard pages.
+
+1. Patient Safety & Harm Intelligence
+
+This dashboard provides an overview of reported patient safety incidents across NHS organisations.
+
+Key features include:
+
+- Total reported incident volume.
+- Incident counts and percentages across five degrees of harm.
+- Monthly patient safety incident trends.
+- Monthly incident breakdown by degree of harm.
+- Top 10 NHS organisations by reported incident volume.
+- Month and organisation slicers for interactive exploration.
+- Key insights and interpretation notes.
+
+2. Never Events Intelligence
+
+This dashboard focuses on reported Never Events between April and October 2024.
+
+Key features include:
+
+- Total reported Never Events.
+- Average and highest monthly Never Event counts.
+- Number of providers reporting Never Events.
+- Never Events by category.
+- Monthly Never Events trend.
+- Top 10 providers by reported Never Event count.
+- Month slicer for interactive exploration.
+
+Both dashboards use a consistent monochrome design to support clear presentation and interpretation of the findings.
+
+Key Findings
+
+Never Events Analysis (April–October 2024)
+
+The analysis identified 225 provisional Never Events across the reporting period.
+
+The leading categories were:
+
+- Wrong site surgery: 101 events.
+- Retained foreign object post procedure: 67 events.
+
+Together, these two categories accounted for most of the reported Never Events, highlighting areas that warrant particular attention in patient safety reviews.
+
+These findings describe reported events and should not be interpreted as risk-adjusted comparisons of provider safety performance.
+
+Key Findings
+
+1. Patient Safety Incident and Harm Analysis (January 2021–December 2024)
+
+The analysis identified approximately 10 million reported patient safety incidents across the reporting period.
+
+The distribution by degree of harm was:
+
+Degree of harm| Reported incidents| Percentage
+No harm| 7.0 million| 69%
+Low harm| 2.7 million| 27%
+Moderate harm| 361,000| 3.53%
+Severe harm| 40,000| 0.4%
+Fatal| 36,000| 0.4%
+
+Key observation: No-harm incidents represented the largest proportion of reported incidents, followed by low-harm incidents. Severe and fatal incidents represented much smaller proportions of the overall reporting volume but remain important categories for patient safety monitoring and clinical review.
+
+2. Monthly and Annual Incident Trends
+
+The monthly trend analysis identified two of the highest reporting months:
+
+- May 2022: 190,151 reported incidents.
+- May 2023: 190,141 reported incidents.
+
+Annual incident reporting also increased over the period:
+
+- 2021: 2,289,400 reported incidents.
+- 2024: 2,741,723 reported incidents.
+
+This represents an increase of approximately 19.8% between 2021 and 2024. The change highlights the importance of monitoring reporting patterns over time, while recognising that changes in reporting activity may not necessarily indicate changes in underlying patient harm.
+
+3. Organisational Variation
+
+The dashboard identified the following organisations with the highest reported incident volumes:
+
+- Manchester University: 196,400 incidents.
+- University Hospitals Birmingham: 188,186 incidents.
+
+These figures demonstrate variation in reported incident volumes across NHS organisations. However, higher reporting counts should not automatically be interpreted as poorer safety performance, as organisation size, patient activity and reporting practices may influence the figures.
+
+4. Never Events Analysis (April–October 2024)
+
+The analysis identified 225 provisional Never Events across the reporting period.
+
+The leading categories were:
+
+- Wrong site surgery: 101 events.
+- Retained foreign object post procedure: 67 events.
+
+Together, these two categories accounted for most of the reported Never Events, highlighting areas that warrant particular attention in patient safety reviews.
+
+These findings describe reported events and should not be interpreted as risk-adjusted comparisons of provider safety performance.
+
+
