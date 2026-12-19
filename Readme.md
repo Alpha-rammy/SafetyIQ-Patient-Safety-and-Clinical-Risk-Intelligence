@@ -146,6 +146,16 @@ Key features include:
 
 Both dashboards use a consistent monochrome design to support clear presentation and interpretation of the findings.
 
+Dashboard Previews
+
+1. Patient Safety & Harm Intelligence
+
+"SafetyIQ Patient Safety and Harm Intelligence Dashboard" (patient-safety-harm-intelligence.png)
+
+2. Never Events Intelligence
+
+"SafetyIQ Never Events Intelligence Dashboard" (never-events-intelligence.png)
+
 Key Findings
 
 Never Events Analysis (April–October 2024)
