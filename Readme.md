@@ -1,9 +1,11 @@
-🏥 SafetyIQ — Patient Safety & Clinical Risk Intelligence
+🏥 SafetyIQ — Patient Safety & Clinical Risk 
 
-"Power BI" (https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-"Healthcare Analytics" (https://img.shields.io/badge/Healthcare-Analytics-0072CE?style=for-the-badge)
-"NHS England" (https://img.shields.io/badge/Data-NHS%20England-005EB8?style=for-the-badge)
-"Status" (https://img.shields.io/badge/Project-Completed-16865B?style=for-the-badge)
+<p align="center">
+  <img src="https://img.shields.io/badge/POWER%20BI-DASHBOARD-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/HEALTHCARE-ANALYTICS-0072CE?style=flat-square" />
+  <img src="https://img.shields.io/badge/DATA-NHS%20ENGLAND-005EB8?style=flat-square" />
+  <img src="https://img.shields.io/badge/PROJECT-COMPLETED-16865B?style=flat-square" />
+</p>
 
 🩺 Introduction: Patient Safety and Clinical Governance
 
