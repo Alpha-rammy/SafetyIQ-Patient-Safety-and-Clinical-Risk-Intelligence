@@ -279,8 +279,9 @@ The project uses publicly available aggregated NHS England data and does not inc
 
 Findings should be interpreted responsibly and should not be used in isolation to judge individual healthcare professionals or rank NHS organisations by patient safety performance.
 
-📁 Repository Structure
+## 📁 Repository Structure
 
+```text
 SafetyIQ-Patient-Safety-and-Clinical-Risk-Intelligence/
 │
 ├── images/
