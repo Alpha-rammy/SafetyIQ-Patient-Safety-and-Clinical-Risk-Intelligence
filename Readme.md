@@ -134,18 +134,20 @@ The date dimension supports time-based analysis of the relevant monthly datasets
 
 Key Findings
 
-1. Patient Safety Incident and Harm Analysis (2021–2024)
+1### 1. Patient Safety Incident and Harm Analysis (2021–2024)
 
 Approximately 10 million reported patient safety incidents were identified across the reporting period.
 
 The distribution by degree of harm was:
 
-Degree of harm| Reported incidents| Percentage
-No harm| 7.0 million| 69%
-Low harm| 2.7 million| 27%
-Moderate harm| 361,000| 3.53%
-Severe harm| 40,000| 0.4%
-Fatal| 36,000| 0.4%
+| Degree of Harm | Reported Incidents | Percentage |
+|---|---:|---:|
+| No harm | 7.0 million | 69% |
+| Low harm | 2.7 million | 27% |
+| Moderate harm | 361,000 | 3.53% |
+| Severe harm | 40,000 | 0.4% |
+| Fatal | 36,000 | 0.4% |
+| **Total (approx.)** | **10 million** | **100%** |
 
 No-harm incidents accounted for the largest proportion of reported incidents, followed by low-harm incidents. Severe and fatal incidents represented smaller proportions but remain important categories for patient safety monitoring and clinical review.
 
