@@ -1,181 +1,142 @@
-
 SafetyIQ — Patient Safety & Clinical Risk Intelligence
+
+Introduction
+
+Patient safety is a fundamental component of healthcare quality. Healthcare organisations routinely collect and report patient safety incidents to identify potential weaknesses in care delivery, monitor harm and support continuous improvement.
+
+Understanding these incidents requires more than examining overall reporting volumes. Analysing degrees of harm, monthly reporting patterns, organisational variation and Never Events can provide a broader picture of reported patient safety concerns.
+
+Never Events are serious, largely preventable patient safety incidents that should not occur when the relevant national guidance and safety measures have been implemented.
+
+From a clinical governance perspective, analysing patient safety reporting data can help identify recurring incident categories, highlight patterns requiring further investigation and support evidence-informed quality improvement discussions.
 
 Project Overview
 
-SafetyIQ is a healthcare analytics project developed in Microsoft Power BI to examine NHS patient safety incident reporting and Never Events.
+SafetyIQ is a patient safety and clinical risk intelligence project developed using Microsoft Power BI.
 
-The project analyses incident volumes, degrees of harm, monthly reporting patterns and organisational variation to identify patient safety concerns and generate insights that can support clinical governance, risk monitoring and quality improvement.
+The project analyses publicly available NHS England patient safety datasets to examine reported incident volumes, degrees of harm, monthly reporting patterns, organisational variation and Never Events.
 
+Using Power Query, data modelling and DAX, I prepared and analysed the datasets and developed two interactive dashboards to communicate the findings.
 
-Business Problem
+The project aims to demonstrate how healthcare data can be transformed into accessible patient safety intelligence to support clinical governance, incident monitoring and quality improvement.
 
-Patient safety incidents provide important information about potential weaknesses in healthcare delivery. However, incident counts alone do not explain the nature, distribution or patterns of reported harm.
+Business Questions
 
-Healthcare organisations need clear analytical reporting to:
+- How many patient safety incidents were reported between January 2021 and December 2024?
+- How are reported incidents distributed across the five degrees of harm?
+- How do incident reporting patterns vary from month to month?
+- Which NHS organisations record the highest reported incident volumes?
+- Which Never Event categories occur most frequently?
+- How do reported Never Events vary across providers?
+- How can these findings inform patient safety monitoring and quality improvement discussions?
 
-- Monitor patient safety incident trends over time.
-- Understand the distribution of incidents by degree of harm.
-- Identify recurring Never Event categories.
-- Examine variation in reported incidents across NHS organisations.
-- Support clinical governance, safety monitoring and quality improvement.
+Project Dashboards
 
-SafetyIQ addresses these needs through interactive Power BI dashboards that transform NHS incident reporting data into accessible and actionable insights.
+1. Patient Safety & Harm Intelligence
 
+Provides an overview of reported patient safety incidents across NHS organisations.
 
-Project Objectives
+patient-safety-harm-intelligence.png.png
 
-The project was designed to:
+Key dashboard features:
 
-- Analyse NHS patient safety incident reporting patterns from January 2021 to December 2024.
-- Examine the distribution of reported incidents across different degrees of harm.
-- Monitor monthly changes in incident reporting.
-- Explore variations in reported incident volumes across NHS organisations.
-- Analyse Never Event categories and their reported frequency.
-- Identify patterns that may warrant further investigation by patient safety and clinical governance teams.
-- Present findings through interactive Power BI dashboards to support evidence-informed decision-making and quality improvement.
+- Total reported incident volume.
+- Incident distribution across five degrees of harm.
+- Monthly incident reporting trends.
+- Monthly breakdown by degree of harm.
+- Top 10 NHS organisations by reported incident volume.
+- Interactive month and organisation slicers.
+
+2. Never Events Intelligence
+
+never-events-intelligence.png.png
+
+Examines provisional Never Events reported between April and October 2024.
+
+Key dashboard features:
+
+- Total reported Never Events.
+- Average and highest monthly event counts.
+- Number of providers reporting Never Events.
+- Never Events by category.
+- Monthly Never Events trends.
+- Top 10 providers by reported Never Event count.
+- Interactive month slicer.
+
+Both dashboards use a consistent monochrome design to support clear presentation and interpretation.
+
+Tools and Technologies
+
+- Microsoft Power BI Desktop: Data modelling, analytical reporting and dashboard development.
+- Power Query: Data preparation, cleaning and validation.
+- DAX: Measures, calculations and analytical indicators.
+- Microsoft Excel / CSV: Working with downloaded NHS England datasets.
+- GitHub: Project documentation and version control.
+- AI assistance: Documentation support and technical troubleshooting.
 
 Data Sources
 
-SafetyIQ uses publicly available NHS England patient safety datasets.
+The project uses publicly available NHS England patient safety datasets.
 
 1. Monthly Counts of Incidents by NHS Trusts
 
-- Source: NHS England
-- Period: January 2021 – December 2024
-- Content: Monthly reported incident totals by NHS organisation, including breakdowns by degree of harm.
-- Purpose: Analyse incident volumes, harm distribution, monthly trends and organisational variation.
+- Reporting period: January 2021 – December 2024.
+- Content: Monthly incident totals by NHS organisation and degree of harm.
+- Purpose: Analyse incident volumes, harm distribution and organisational variation.
 
 2. NRLS Monthly Report England
 
-- Source: NHS England
-- Period: January 2021 – December 2024
-- Content: Monthly incident records grouped by degree of physical harm and reporting source.
-- Purpose: Examine national incident reporting patterns and harm classifications.
+- Reporting period: January 2021 – December 2024.
+- Content: Monthly incident reporting figures grouped by degree of physical harm and reporting source.
+- Purpose: Examine national patient safety reporting patterns.
 
 3. Provisional Never Events Data
 
-- Source: NHS England
-- Reporting period: 1 April – 31 October 2024
+- Reporting period: April – October 2024.
 - Content: Reported Never Events by month, category and provider.
-- Purpose: Examine recurring Never Event categories, monthly patterns and provider-level reporting.
+- Purpose: Examine recurring Never Event categories and provider-level reporting.
 
-Data interpretation: These datasets have different reporting structures and purposes. They are analysed separately where appropriate. Never Events figures are provisional and should not be interpreted as risk-adjusted measures of provider safety performance.
+The datasets have different reporting structures and purposes. They are analysed separately where appropriate rather than treated as interchangeable or combined event records.
 
-Tools & Technologies
+Analytical Approach
 
-Tool| Purpose
-Microsoft Power BI Desktop| Data modelling, DAX calculations and interactive dashboard development
-Power Query| Data import, cleaning, transformation and validation
-DAX| Measures, calculations and time-based analysis
-Microsoft Excel / CSV| Working with downloaded NHS England datasets
-GitHub| Project documentation and version control
-AI assistance with  documentation and troubleshooting
+The project followed an end-to-end healthcare analytics workflow:
 
-The analysis and dashboards were developed in Power BI, with Power Query used for data preparation and DAX used for analytical calculations.
+1. Business understanding and definition of analytical questions.
+2. Data understanding and exploration.
+3. Importing NHS England datasets into Power BI.
+4. Data cleaning, transformation and validation using Power Query.
+5. Development of the Power BI data model.
+6. Creation of date and supporting dimension tables.
+7. Development of DAX measures and analytical calculations.
+8. Analysis of incident volumes and degrees of harm.
+9. Examination of monthly trends and organisational variation.
+10. Analysis of Never Event categories and provider reporting.
+11. Development of interactive Power BI dashboards.
+12. Interpretation of findings, recommendations and limitations.
 
+Data Modelling
 
-Data Preparation & Validation
+The Power BI data model was organised around separate analytical tables to accommodate the different reporting structures.
 
-Data preparation was carried out in Power Query before loading the datasets into the Power BI data model.
+Key tables include:
 
-The process included:
+- "Fact_Incidents"
+- "NRLS_Monthly"
+- "Fact_NeverEvents_Monthly"
+- "Fact_NeverEvents_Category"
+- "Fact_NeverEvents_Provider"
+- "Dim_Date"
+- "Harm_Category"
+- "SafetyIQ_Measures"
 
-- Importing the NHS England datasets into Power BI.
-- Assigning appropriate data types to dates, organisation identifiers, text fields and numerical fields.
-- Checking column quality to identify missing values and data errors.
-- Validating incident totals by comparing monthly totals against the sum of the five harm categories.
-- Checking for duplicate records using relevant organisation, month and dataset identifiers.
-- Confirming that the reporting periods covered the expected months.
-- Reviewing Never Events monthly, category and provider totals for consistency.
-
-These checks helped establish confidence in the data used for the dashboard calculations and visualisations.
-
-
-Data Model
-
-The SafetyIQ data model was developed in Power BI to organise the datasets and support consistent analysis.
-
-The model includes:
-
-- Fact_Incidents: Monthly incident totals by NHS organisation and degree of harm.
-- NRLS_Monthly: Monthly incident records grouped by physical harm category and reporting source.
-- Fact_NeverEvents_Monthly: Monthly Never Event counts.
-- Fact_NeverEvents_Category: Never Event counts by category.
-- Fact_NeverEvents_Provider: Never Event counts by reporting provider.
-- Dim_Date: A calendar table used to support date-based analysis and time intelligence.
-- Harm_Category: A supporting table used to display all five degrees of harm consistently.
-- SafetyIQ_Measures: A dedicated table containing the project's DAX measures.
-
-The date table is connected to the main incident, NRLS and monthly Never Events tables through their respective date fields. The Never Events category and provider tables are analysed separately because they do not share the same monthly date structure.
-
-This structure supports the dashboard calculations while keeping datasets with different reporting structures distinct.
-
-
-Dashboard Features
-
-SafetyIQ contains two interactive Power BI dashboard pages.
-
-1. Patient Safety & Harm Intelligence
-
-This dashboard provides an overview of reported patient safety incidents across NHS organisations.
-
-Key features include:
-
-- Total reported incident volume.
-- Incident counts and percentages across five degrees of harm.
-- Monthly patient safety incident trends.
-- Monthly incident breakdown by degree of harm.
-- Top 10 NHS organisations by reported incident volume.
-- Month and organisation slicers for interactive exploration.
-- Key insights and interpretation notes.
-
-2. Never Events Intelligence
-
-This dashboard focuses on reported Never Events between April and October 2024.
-
-Key features include:
-
-- Total reported Never Events.
-- Average and highest monthly Never Event counts.
-- Number of providers reporting Never Events.
-- Never Events by category.
-- Monthly Never Events trend.
-- Top 10 providers by reported Never Event count.
-- Month slicer for interactive exploration.
-
-Both dashboards use a consistent monochrome design to support clear presentation and interpretation of the findings.
-
-Dashboard Previews
-
-1. Patient Safety & Harm Intelligence
-
-"SafetyIQ Patient Safety and Harm Intelligence Dashboard" (patient-safety-harm-intelligence.png)
-
-2. Never Events Intelligence
-
-"SafetyIQ Never Events Intelligence Dashboard" (never-events-intelligence.png)
+The date dimension supports time-based analysis of the relevant monthly datasets. Never Events category and provider tables are analysed separately where their reporting structures do not support direct monthly relationships.
 
 Key Findings
 
-Never Events Analysis (April–October 2024)
+1. Patient Safety Incident and Harm Analysis (2021–2024)
 
-The analysis identified 225 provisional Never Events across the reporting period.
-
-The leading categories were:
-
-- Wrong site surgery: 101 events.
-- Retained foreign object post procedure: 67 events.
-
-Together, these two categories accounted for most of the reported Never Events, highlighting areas that warrant particular attention in patient safety reviews.
-
-These findings describe reported events and should not be interpreted as risk-adjusted comparisons of provider safety performance.
-
-Key Findings
-
-1. Patient Safety Incident and Harm Analysis (January 2021–December 2024)
-
-The analysis identified approximately 10 million reported patient safety incidents across the reporting period.
+Approximately 10 million reported patient safety incidents were identified across the reporting period.
 
 The distribution by degree of harm was:
 
@@ -186,30 +147,34 @@ Moderate harm| 361,000| 3.53%
 Severe harm| 40,000| 0.4%
 Fatal| 36,000| 0.4%
 
-Key observation: No-harm incidents represented the largest proportion of reported incidents, followed by low-harm incidents. Severe and fatal incidents represented much smaller proportions of the overall reporting volume but remain important categories for patient safety monitoring and clinical review.
+No-harm incidents accounted for the largest proportion of reported incidents, followed by low-harm incidents. Severe and fatal incidents represented smaller proportions but remain important categories for patient safety monitoring and clinical review.
 
-2. Monthly and Annual Incident Trends
+2. Monthly and Annual Reporting Trends
 
-The monthly trend analysis identified two of the highest reporting months:
+The highest monthly reporting volumes included:
 
-- May 2022: 190,151 reported incidents.
-- May 2023: 190,141 reported incidents.
+- May 2022: 190,151 incidents.
+- May 2023: 190,141 incidents.
 
-Annual incident reporting also increased over the period:
+Annual reporting volumes also increased:
 
-- 2021: 2,289,400 reported incidents.
-- 2024: 2,741,723 reported incidents.
+- 2021: 2,289,400 incidents.
+- 2024: 2,741,723 incidents.
 
-This represents an increase of approximately 19.8% between 2021 and 2024. The change highlights the importance of monitoring reporting patterns over time, while recognising that changes in reporting activity may not necessarily indicate changes in underlying patient harm.
+This represents an approximately 19.8% increase between 2021 and 2024.
+
+Changes in reported volumes may reflect reporting activity and practices as well as changes in underlying incident occurrence. They should not automatically be interpreted as evidence of increased patient harm.
 
 3. Organisational Variation
 
-The dashboard identified the following organisations with the highest reported incident volumes:
+The organisations with the highest reported incident volumes included:
 
 - Manchester University: 196,400 incidents.
 - University Hospitals Birmingham: 188,186 incidents.
 
-These figures demonstrate variation in reported incident volumes across NHS organisations. However, higher reporting counts should not automatically be interpreted as poorer safety performance, as organisation size, patient activity and reporting practices may influence the figures.
+These figures demonstrate variation in reported incident volumes across NHS organisations.
+
+However, differences in organisational size, patient activity and reporting culture may influence these figures. Higher reporting volumes do not necessarily indicate poorer patient safety performance.
 
 4. Never Events Analysis (April–October 2024)
 
@@ -220,55 +185,80 @@ The leading categories were:
 - Wrong site surgery: 101 events.
 - Retained foreign object post procedure: 67 events.
 
-Together, these two categories accounted for most of the reported Never Events, highlighting areas that warrant particular attention in patient safety reviews.
+These two categories accounted for a substantial proportion of the reported Never Events, highlighting areas that warrant attention in patient safety reviews and quality improvement discussions.
 
-These findings describe reported events and should not be interpreted as risk-adjusted comparisons of provider safety performance.
+The figures are provisional and should not be interpreted as risk-adjusted comparisons of provider safety performance.
 
+Business Recommendations
 
-Limitations
+- Monitor monthly incident reporting patterns to identify changes that may warrant further investigation.
+- Review the distribution of incidents across degrees of harm to support clinical governance discussions.
+- Investigate recurring Never Event categories to identify opportunities for reviewing existing safety procedures.
+- Examine organisational reporting variation alongside patient activity, organisational size and reporting practices.
+- Monitor severe and fatal incident reporting as part of wider patient safety oversight.
+- Combine incident reporting information with additional operational and clinical data to support more comprehensive safety analysis.
 
-The findings from SafetyIQ should be interpreted in the context of the following limitations:
+Skills Demonstrated
 
-1. Incident reporting does not represent all patient harm: The datasets contain reported incidents. Not every incident may be reported, so recorded volumes may differ from the true occurrence of patient harm.
+Data Preparation and Quality
 
-2. Reporting culture and activity: Differences in reporting volumes across NHS organisations may reflect organisation size, patient activity and reporting practices. Higher counts do not necessarily indicate poorer patient safety performance.
+- Data import and transformation using Power Query.
+- Data type validation and data quality checks.
+- Identification of missing values and duplicate records.
+- Validation of monthly incident totals.
+- Preparation of analysis-ready datasets.
 
-3. No risk-adjusted organisational comparisons: The analysis uses reported counts rather than rates based on patient activity or other appropriate denominators. It therefore cannot establish which organisations have higher underlying safety risks.
+Data Modelling and Analysis
 
-4. Provisional Never Events data: The Never Events dataset covers April to October 2024 and is provisional. The figures may be subject to review and should not be treated as final annual totals.
+- Power BI data modelling.
+- Fact and dimension table organisation.
+- Date dimension development.
+- Relationship management across analytical tables.
+- DAX measures and calculations.
+- Time-based and comparative analysis.
 
-5. Different reporting datasets: The main incident dataset, NRLS monthly report and Never Events data have different structures and reporting purposes. Their figures should not be combined as though they represent separate, non-overlapping events.
+Data Visualisation and Reporting
 
-6. Limited causal interpretation: The dashboards identify patterns and variation in reported incidents but do not establish the causes of incidents or determine whether harm was avoidable.
+- Interactive Power BI dashboard development.
+- KPI reporting and analytical indicators.
+- Trend analysis and category breakdowns.
+- Organisational comparisons.
+- Slicer-based dashboard interaction.
+- Communication of analytical findings.
 
-7. Governance & Ethical Considerations
+Healthcare and Clinical Governance Analytics
 
-SafetyIQ uses publicly available, aggregated NHS England data for analytical and educational purposes.
-
-The project follows these principles:
-
-- Data privacy: No patient-identifiable information is used in the analysis.
-- Confidentiality: The project does not attempt to identify individual patients or disclose confidential clinical information.
-- Responsible interpretation: Reported incident counts are presented with appropriate context and are not treated as definitive measures of patient safety performance.
-- Data integrity: Data preparation and validation checks were carried out to support the accuracy and consistency of the analysis.
-- Ethical reporting: Findings are presented objectively, avoiding unsupported conclusions about individual NHS organisations or healthcare professionals.
-- Transparency: Data sources, reporting periods and analytical limitations are documented to help users understand the scope of the project.
-
-The project is intended to demonstrate responsible healthcare data analysis and support evidence-informed patient safety discussions. 
+- Patient safety incident reporting analysis.
+- Analysis of degrees of harm.
+- Never Events reporting analysis.
+- Understanding of clinical governance and quality improvement.
+- Responsible interpretation of healthcare performance data.
+- Awareness of data governance and analytical limitations.
 
 Business Value
 
-SafetyIQ demonstrates how publicly available healthcare data can be transformed into structured patient safety intelligence through Power BI.
+SafetyIQ demonstrates how publicly available NHS patient safety information can be transformed into structured analytical reporting.
 
-The dashboards provide several potential benefits:
+The dashboards provide a practical way to explore incident volumes, monitor reported harm, examine recurring Never Event categories and identify reporting patterns that may warrant further investigation.
 
-- Improved visibility: Brings incident volumes, harm categories and Never Event patterns into an accessible reporting environment.
-- More efficient monitoring: Interactive dashboards allow users to explore reporting trends without manually reviewing multiple datasets.
-- Evidence-informed prioritisation: Highlights incident categories and reporting patterns that may warrant further clinical investigation.
-- Support for clinical governance: Provides an analytical resource for patient safety discussions, incident reviews and quality improvement planning.
-- Organisational insight: Makes variations in reported incident volumes visible while encouraging appropriate interpretation of the figures.
+By bringing these indicators into an interactive reporting environment, the project demonstrates the potential to improve access to patient safety information and support evidence-informed clinical governance and quality improvement discussions.
 
-The project demonstrates the potential of business intelligence tools to improve access to healthcare information and support more informed patient safety decisions.
+Limitations and Governance
+
+The analysis is descriptive and identifies patterns in reported incidents. It does not establish the causes of incidents or determine whether harm was avoidable.
+
+Important limitations include:
+
+- Incident reporting: Not all patient safety incidents may be reported. Recorded figures may therefore differ from the true occurrence of harm.
+- Reporting practices: Differences in reporting culture and activity may influence organisational reporting volumes.
+- No risk adjustment: Incident counts are not adjusted for patient activity, admissions or other relevant denominators.
+- Provisional Never Events: The April–October 2024 figures are provisional and may be subject to revision.
+- Different dataset structures: The incident, NRLS and Never Events datasets have different reporting purposes and should not be treated as interchangeable or non-overlapping event records.
+- Limited causal interpretation: The analysis does not establish why incidents occur or determine the effectiveness of individual safety interventions.
+
+The project uses publicly available aggregated NHS England data and does not include patient-identifiable information.
+
+Findings should be interpreted responsibly and should not be used in isolation to judge individual healthcare professionals or rank NHS organisations by patient safety performance.
 
 Repository Structure
 
@@ -282,16 +272,30 @@ SafetyIQ-Patient-Safety-and-Clinical-Risk-Intelligence/
 │
 └── README.md
 
-The repository contains the Power BI report, dashboard preview images and project documentation.
+Project Documentation
+
+- "Patient Safety & Harm Intelligence Dashboard" (images/patient-safety-harm-intelligence.png)
+- "Never Events Intelligence Dashboard" (images/never-events-intelligence.png)
+- "Power BI Report" (SafetyIQ.pbix)
+
+Intended Stakeholders
+
+The analysis is relevant to:
+
+- Patient Safety Teams: To monitor reported incidents and identify patterns requiring further investigation.
+- Clinical Governance Teams: To support patient safety reviews and quality improvement discussions.
+- NHS Trust Quality Managers: To explore incident reporting patterns and organisational variation.
+- Clinical Leads: To examine reported harm categories and recurring Never Event types.
+- Healthcare Service Managers: To support discussions about operational safety monitoring and service improvement.
+
+These are the intended users of the analysis; the project does not claim that these stakeholders were directly consulted.
 
 Conclusion
 
-SafetyIQ demonstrates the application of Microsoft Power BI to healthcare data analytics, focusing on NHS patient safety incident reporting, degrees of harm, monthly trends, organisational variation and Never Events.
+SafetyIQ demonstrates the application of Microsoft Power BI to patient safety and clinical governance analytics.
 
-Through data preparation, validation, data modelling, DAX calculations and interactive dashboard development, the project transforms multiple NHS England datasets into an accessible analytical resource.
+Through data preparation, validation, modelling, DAX calculations and interactive dashboard development, the project transforms multiple NHS England datasets into an accessible analytical resource.
 
-The project has strengthened my practical understanding of healthcare data analysis and demonstrated how business intelligence can support patient safety monitoring, clinical governance and quality improvement.
+By examining incident volumes, degrees of harm, reporting trends, organisational variation and Never Events, the project demonstrates how healthcare analytics can support patient safety monitoring and evidence-informed quality improvement.
 
-SafetyIQ also reinforces the importance of responsible data interpretation, particularly when analysing reported incidents and comparing healthcare organisations.
-
-
+It also highlights the importance of responsible data interpretation when analysing reported incidents and examining variation across healthcare organisations.
